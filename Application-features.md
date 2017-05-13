@@ -1,5 +1,5 @@
 User:
-![](ipic.su/img/img7/fs/admin.1494697846.png][img]http://ipic.su/img/img7/tn/admin.1494697846.png)
+![](http://ipic.su/7yucr8)
 1. View all concerts.
 2. View info about organizers.
 3. Show concerts filters by city.
