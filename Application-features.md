@@ -1,0 +1,11 @@
+Users:
+1. View all concerts.
+2. View info about organisers.
+3. Book tickets.
+4. View booked tickets.
+5. Edit own info.
+
+Administrator
+1. Add new organizer.
+2. Add new concert.
+3. Edit concert info.
