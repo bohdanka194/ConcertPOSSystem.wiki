@@ -1,5 +1,5 @@
-User:![](https://photos.google.com/photo/AF1QipPmP7QlGheTS52O1_uTJSN7Zzt7GXCBE6WCs_lU)
-https://photos.google.com/search/_tra_/photo/AF1QipPmP7QlGheTS52O1_uTJSN7Zzt7GXCBE6WCs_lU?hl=uk
+User:
+![]([url=http://ipic.su/img/img7/fs/admin.1494697846.png][img]http://ipic.su/img/img7/tn/admin.1494697846.png[/img][/url])
 1. View all concerts.
 2. View info about organizers.
 3. Show concerts filters by city.
