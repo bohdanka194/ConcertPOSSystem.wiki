@@ -1,6 +1,8 @@
 Users:
+
 1. View all concerts.
-2. View info about organisers.
+2. View info about organizers.
+3. Show concerts filters by city.
 3. Book tickets.
 4. View booked tickets.
 5. Edit own info.
